@@ -1,0 +1,17 @@
+create database HolidayPackage;
+
+create table Package_Details
+(
+package_id varchar(25),
+source_place varchar(25),
+destination_place varchar(25), 
+no_of_days int, 
+package_cost int
+);
+
+select *
+from package_details
+where no_of_days = (
+    select min(no_of_days)
+    from package_details
+);

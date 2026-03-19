@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="NewWizardAction">
+		<item key="NewWizardSelectionPage.STORE_SELECTED_ID" value="org.springsource.ide.eclipse.commons.gettingstarted.wizard.boot.NewSpringBootWizard"/>
+		<list key="NewWizardSelectionPage.STORE_EXPANDED_CATEGORIES_ID">
+			<item value="org.eclipse.jdt.ui.java"/>
+			<item value="org.eclipse.m2e"/>
+			<item value="org.springsource.ide.eclipse.boot.wizards.category"/>
+		</list>
+	</section>
+	<section name="ChooseWorkspaceDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="615"/>
+		<item key="DIALOG_Y_ORIGIN" value="274"/>
+	</section>
+	<section name="WORKBENCH_SETTINGS">
+		<list key="ENABLED_TRANSFERS">
+		</list>
+	</section>
+	<section name="CleanDialogSettings">
+		<item key="TOGGLE_SELECTED" value="true"/>
+		<item key="DIALOG_WIDTH" value="662"/>
+		<item key="DIALOG_HEIGHT" value="434"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\ADMIN\Downloads\spring-boot-actuator-example"/>
+			<item value="C:\Users\ADMIN\Downloads\AirlinesBooking_2063493"/>
+			<item value="C:\Users\ADMIN\Downloads\Airlines_Booking_SpringMvc\Airlines_Booking_SpringMvc"/>
+			<item value="C:\Users\ADMIN\Downloads\Project Module 1\Backend\OnlineBookStoreApplication"/>
+			<item value="C:\Users\ADMIN\Downloads\CTS_SpringBoot2022_second"/>
+			<item value="C:\Users\ADMIN\Downloads\CTS_SpringBoot2022"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\05 CarStore\carstore\carstore"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\02 TaxClaim\Solution\Tax Claim App_2\TMS"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\02 TaxClaim\TMS\TMS"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\irctc (1)\irctc"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\irctc (1)"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\BuffetRestaurant\BuffetRestaurant"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\03 Recharge PlannerApp\Solution\RechargePlannerApp"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\04 RetailShop\Solution\RetailShop"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage 2 Model Questions with Answers\01 Mobile\Solution\Mobile Accessories Shop V1\MobileAccessoriesShop"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage ICT 2\Stage 2\Stage 2\CarStoreSystem"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage ICT 2\Stage 2\Stage 2\CustomerIssueTracker\Solution2\CustomerIssueTracker final"/>
+			<item value="C:\Users\ADMIN\Desktop\ICT_2 Final\MobileAccessoriesShop"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage ICT 2\Stage 2\Stage 2\Mobile Accessories Shop V1_Yes"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage ICT 2\Stage 2\Stage 2\CustomerIssueTracker"/>
+			<item value="C:\Users\ADMIN\Desktop\Stage ICT 2\Stage 2 Model Questions with Answers\01 Mobile"/>
+			<item value="C:\Users\ADMIN\Desktop\STAGE\STAGE_2_ICT\irctc"/>
+		</list>
+	</section>
+</section>
